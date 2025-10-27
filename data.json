@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nama": "FIFA 24",
+    "platform": "PS5",
+    "genre": "Sports",
+    "gambar": "images/image3.png"
+  },
+  {
+    "id": 2,
+    "nama": "GTA V",
+    "platform": "PS4",
+    "genre": "Action Adventure",
+    "gambar": "images/image4.png"
+  },
+  {
+    "id": 3,
+    "nama": "God of War Ragnarok",
+    "platform": "PS5",
+    "genre": "Action RPG",
+    "gambar": "images/image5.png"
+  },
+  {
+    "id": 4,
+    "nama": "Tekken 8",
+    "platform": "PS5",
+    "genre": "Fighting",
+    "gambar": "images/image6.png"
+  },
+  {
+    "id": 5,
+    "nama": "Resident Evil 4 Remake",
+    "platform": "PS5",
+    "genre": "Survival Horror",
+    "gambar": "images/image7.png"
+  },
+  {
+    "id": 6,
+    "nama": "Spider-Man 2",
+    "platform": "PS5",
+    "genre": "Action",
+    "gambar": "images/image8.png"
+  }
+]
